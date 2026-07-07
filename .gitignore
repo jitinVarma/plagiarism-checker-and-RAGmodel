@@ -1,0 +1,24 @@
+# Virtual environment
+.venv/
+venv/
+
+# ChromaDB data (regenerated when the app runs)
+chroma_db/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# macOS system files
+.DS_Store
+
+# Test/scratch files (optional — only if you kept them instead of deleting)
+test_ollama.py
+test_flant5.py
+extract.py
+check.py
+
+# Uploaded test PDFs (optional — don't commit your personal test docs)
+documents/
+*.pdf
+
